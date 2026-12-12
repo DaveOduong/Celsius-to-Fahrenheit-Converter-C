@@ -2,11 +2,21 @@
 
 A simple C command-line program that converts temperatures from Celsius to Fahrenheit.
 
+## Conversion Formula
+
+\[
+°F = (°C \times \frac{9}{5}) + 32
+\]
+
+Where:
+- **°F** = Temperature in Fahrenheit.
+- **°C** = Temperature in Celsius.
+
 ## How It Works
 
 1. Prompts the user to enter a temperature in Celsius.
 2. Validates the input to ensure it is numeric.
-3. Converts the temperature using the standard conversion formula.
+3. Converts the temperature using the formula above.
 4. Displays the result rounded to two decimal places.
 
 ## Usage
@@ -46,7 +56,6 @@ Invalid input. Please enter a numeric value.
 ## Technical Details
 
 - **Language:** C
-- **Input:** `double` (floating-point)
-- **Validation:** Checks the return value of `scanf()`.
-- **Conversion:** Uses floating-point arithmetic for accurate results.
-- **Output:** Displays temperatures to two decimal places.
+- **Data type:** `double`
+- **Input validation:** Checks the return value of `scanf()`.
+- **Output precision:** Two decimal places.
