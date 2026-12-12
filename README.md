@@ -4,14 +4,12 @@ A simple C command-line program that converts temperatures from Celsius to Fahre
 
 ## Conversion Formula
 
-\[
-°F = (°C \times \frac{9}{5}) + 32
-\]
+**Fahrenheit = (Celsius × 9 / 5) + 32**
 
 Where:
 - **°F** = Temperature in Fahrenheit.
 - **°C** = Temperature in Celsius.
-
+  
 ## How It Works
 
 1. Prompts the user to enter a temperature in Celsius.
